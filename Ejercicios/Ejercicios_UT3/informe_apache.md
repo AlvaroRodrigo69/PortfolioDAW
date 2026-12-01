@@ -1,5 +1,6 @@
 # Instalación y configuración de un servidor web Apache en Ubuntu
----
+## Álvaro Rodrigo Morales
+
 ## Índice
 
 1. [Introducción](#1-introducción)

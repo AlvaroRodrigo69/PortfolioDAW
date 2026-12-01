@@ -1,5 +1,6 @@
 # Iniciación a la Virtualización: Ubuntu y Docker
----
+## Álvaro Rodrigo Morales
+
 ## Índice
 
 1. [Introducción](#1-introducción)
